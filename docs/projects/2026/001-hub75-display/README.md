@@ -30,17 +30,17 @@ https://learn.adafruit.com/rgb-led-matrices-matrix-panels-with-circuitpython/adv
 
 ### Design
 
-- [Design Considerations Wooden Enclosure](/projects/hub75-display/design-considerations-wooden-enclosure)
-- [Design Considerations Aluminum Frame](/projects/hub75-display/design-considerations-aluminium-frame)
-- [HUB75 Power Connection](/projects/hub75-display/hub75-power-connections)
-- [Finishing](/projects/hub75-display/finishing)
-- [Woodworking Videos](/projects/hub75-display/woodworking-videos)
+- [Design Considerations Wooden Enclosure](./design-considerations-wooden-enclosure)
+- [Design Considerations Aluminum Frame](./design-considerations-aluminium-frame)
+- [HUB75 Power Connection](./hub75-power-connections)
+- [Finishing](./finishing)
+- [Woodworking Videos](./woodworking-videos)
 
 ### Parts
 
-- [Parts and Suppliers](/projects/hub75-display/parts-and-suppliers)
-- [Wood Suppliers](/projects/hub75-display/wood-suppliers)
-- [Feet](/projects/hub75-display/feet)
+- [Parts and Suppliers](.parts-and-suppliers)
+- [Wood Suppliers](./wood-suppliers)
+- [Feet](./feet)
 
 ## Data
 
